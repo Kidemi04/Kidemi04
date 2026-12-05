@@ -11,3 +11,4 @@ Focused on full-stack web engineering, backend systems, and applied AI software.
 ### Contact
 - **LinkedIn:** [linkedin.com/in/kelvinfong2004](https://www.linkedin.com/in/kelvinfong2004/)
 - **Email:** fongkelvin04@gmail.com
+- Find me on X (@kelvinfongnee)
